@@ -389,7 +389,7 @@ $(SHARED_BUILD)/newlib.txt : lib/libounce_shared.a ../toolchain/newlib-for-share
 # names are ones that compiled code refers to and no header declares:
 # __tls_get_addr for general-dynamic thread-local variables, and devkitPro's
 # __system_argc and __system_argv.
-SHARED_EXTRA_EXPORTS	:=	__tls_get_addr __system_argc __system_argv
+SHARED_EXTRA_EXPORTS	:=	__tls_get_addr __system_argc __system_argv __syscall_thread_create_ex __syscall_thread_join_ex
 SHARED_ABI_UPDATE	?=
 
 # An update of the list runs the rule even when its output is new.

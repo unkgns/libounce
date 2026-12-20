@@ -16,6 +16,7 @@ void virtmemSetup(void);
 void newlibSetup(void);
 void argvSetup(void);
 void __libnx_init_thread(void);
+void __libnx_reap_detached(void);
 void __libnx_init_time(void);
 bool __libnx_hosversion_is_set(void);
 void __libnx_init_cwd(void);
@@ -243,6 +244,7 @@ void __attribute__((weak)) NX_NORETURN __libnx_exit(int rc)
 {
     // Clean up services.
     __appExit();
+    __libnx_reap_detached();
 
 #ifdef LIBOUNCE_SHARED
     // libounce.so: the libraries that the program loaded with dlopen and did

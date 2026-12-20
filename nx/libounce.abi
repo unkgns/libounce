@@ -56,8 +56,11 @@ __syscall_lock_try_acquire
 __syscall_lock_try_acquire_recursive
 __syscall_nanosleep
 __syscall_thread_create
+__syscall_thread_create_ex
+__syscall_thread_detach
 __syscall_thread_exit
 __syscall_thread_join
+__syscall_thread_join_ex
 __syscall_thread_self
 __syscall_tls_create
 __syscall_tls_delete
