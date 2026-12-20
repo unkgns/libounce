@@ -41,7 +41,7 @@ ifeq ($(strip $(DEVKITPRO)),)
 $(error "Please set DEVKITPRO in your environment. export DEVKITPRO=<path to>devkitPro)
 endif
 
-LIBNX	:=	$(DEVKITPRO)/libounce
+LIBNX	?=	$(DEVKITPRO)/libounce
 
 include $(LIBNX)/switch2_cpu.mk
 
