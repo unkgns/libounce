@@ -78,3 +78,6 @@ NX_INLINE void initializeTlsArea(void* area)
 }
 
 #endif
+
+void __libnx_thread_cleanup(void);
+void NX_NORETURN __libnx_thread_exit(void);
